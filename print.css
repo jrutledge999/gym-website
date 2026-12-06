@@ -1,0 +1,21 @@
+/* Print style sheet - makes the home page readable on paper */
+@page { margin: 0.75in; }
+body { font-family: Georgia, "Times New Roman", serif; font-size: 12pt; line-height: 1.5; color: #000; background: #fff; }
+header nav, .slicknav_menu, .skip, .message, .pager, footer a { display: none !important; }
+header { background: none; text-align: left; padding: 0; border-bottom: 2px solid #000; margin-bottom: 1rem; }
+.brand { color: #000; font-size: 14pt; text-decoration: none; }
+main { max-width: none; padding: 0; }
+.hero { display: block; }
+.hero img { width: 3in; margin: 0 0 .5rem; box-shadow: none; border-radius: 0; }
+h1 { font-size: 24pt; color: #000; }
+h2 { font-size: 16pt; color: #000; text-align: left; margin-top: 1rem; page-break-after: avoid; }
+.panel, .card { background: none; border: 1px solid #999; box-shadow: none; page-break-inside: avoid; padding: .5rem; margin-bottom: .5rem; }
+.cards { display: block; }
+.card { max-width: none; }
+.topic img { display: none; }
+.topic span { display: none; }
+a { color: #000; text-decoration: none; }
+.refs a::after { content: ""; }
+footer { background: none; border-top: 1px solid #000; padding: .5rem 0; text-align: left; font-size: 10pt; }
+img { height: auto; max-width: 100%; }
+.topic { display: block; }

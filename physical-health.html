@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<!--
+  Page: Physical Health Benefits
+  Site: The Benefits of Going to the Gym: Building a Stronger, Healthier Lifestyle
+  Author: Jamellia Rutledge | Course: ITEC-236 Final Project
+  Date produced: 2026-12-04 | Date tested: 2026-12-06
+  Tested in: Google Chrome (desktop and phone-size window); HTML5 and CSS3 only plus jQuery and SlickNav
+  Comments: Navigation is shared on every page and turns into a SlickNav menu on small screens.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Physical Health Benefits: educational information about the benefits of going to the gym and exercising regularly.">
+  <meta name="keywords" content="gym, exercise, fitness, health, strength, endurance, nutrition, recovery">
+  <meta name="author" content="Jamellia Rutledge">
+  <meta name="date-produced" content="2026-12-04">
+  <meta name="date-tested" content="2026-12-06">
+  <title>Physical Health Benefits | The Benefits of Going to the Gym</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;family=Playfair+Display:ital,wght@0,600;1,500&amp;display=swap">
+  <link rel="stylesheet" href="slicknav.min.css">
+  <link rel="stylesheet" href="style.css" media="screen">
+  <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">&#9825; Stronger &amp; Healthier</a>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="physical-health.html" aria-current="page">Physical Health</a></li>
+        <li><a href="mental-health.html">Mental Health</a></li>
+        <li><a href="strength-endurance.html">Strength &amp; Endurance</a></li>
+        <li><a href="gym-routine.html">Gym Routine</a></li>
+        <li><a href="nutrition-recovery.html">Nutrition &amp; Recovery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div>
+        <h1>Physical Health Benefits</h1>
+        <p class="lead">Regular physical activity supports your general health in many ways, and you do not need intense workouts to benefit.</p>
+      </div>
+      <img src="images/physical-health.svg" alt="A heart with a heartbeat line" width="600" height="440">
+    </section>
+
+    <section>
+      <h2>How Exercise Helps Your Body</h2>
+      <div class="cards">
+        <article class="card"><h3>Heart Health</h3><p>Being active lowers the risk of heart disease and stroke and can help reduce blood pressure.</p></article>
+        <article class="card"><h3>Muscles &amp; Bones</h3><p>Activity helps you keep muscle mass and strength, which supports everyday tasks.</p></article>
+        <article class="card"><h3>Mobility</h3><p>Moving and stretching regularly can help you move more comfortably through daily life.</p></article>
+        <article class="card"><h3>Healthy Weight</h3><p>Exercise can help you maintain a healthy weight, along with balanced eating.</p></article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Different Exercise, Different Benefits</h2>
+      <table>
+        <caption>Two main types of exercise</caption>
+        <tr><th scope="col">Type</th><th scope="col">Examples</th><th scope="col">Main benefit</th></tr>
+        <tr><td>Aerobic</td><td>Walking, cycling, elliptical</td><td>Challenges the heart and lungs</td></tr>
+        <tr><td>Resistance</td><td>Weights, machines, bands</td><td>Develops muscle strength</td></tr>
+      </table>
+    </section>
+
+    <section class="panel">
+      <h2>How Much Activity?</h2>
+      <div class="two-col">
+        <div><h3>Adults</h3><p>Aim for at least 150 minutes of moderate aerobic activity a week (or 75 minutes of vigorous activity), plus muscle-strengthening on at least 2 days.</p></div>
+        <div><h3>Ages 6&ndash;17</h3><p>Aim for at least 60 minutes of moderate-to-vigorous activity every day, including vigorous, muscle-strengthening and bone-strengthening activity on at least 3 days a week each.</p></div>
+      </div>
+      <p>These are goals to build toward, not a starting requirement.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Useful Tips</h2>
+      <ul class="tips">
+        <li>Start with a 10-minute walk and add time gradually.</li>
+        <li>Mix aerobic and resistance exercise during the week.</li>
+        <li>Pick a pace where you can still talk while moving.</li>
+      </ul>
+    </section>
+
+    <p class="source">Learn more: <a href="https://www.cdc.gov/physical-activity-basics/benefits/index.html">Centers for Disease Control and Prevention</a> and <a href="https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/aha-recs-for-physical-activity-in-adults">American Heart Association</a></p>
+
+    <nav class="pager" aria-label="Previous and next page">
+      <a class="button light" href="index.html">&larr; Home</a>
+      <a class="button" href="mental-health.html">Mental Health &rarr;</a>
+    </nav>
+  </main>
+
+  <footer>
+    <p><strong>The Benefits of Going to the Gym: Building a Stronger, Healthier Lifestyle</strong></p>
+    <p>This site is for education only. It is not medical advice and does not promise specific fitness results. Choose activities that match your abilities, and ask a qualified health professional if you have questions about exercising safely.</p>
+    <p><a href="index.html#references">References</a></p>
+    <p>Jamellia Rutledge &middot; ITEC-236 Final Project</p>
+    <p class="dates">Date produced: December 4, 2026 &middot; Date tested: December 6, 2026</p>
+  </footer>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery.slicknav.min.js"></script>
+  <script>
+    $(function () {
+      $("#menu").slicknav({ prependTo: "header", label: "Menu", allowParentLinks: true });
+    });
+  </script>
+</body>
+</html>
