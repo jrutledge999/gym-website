@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!--
+  Page: Thank You
+  Site: The Benefits of Going to the Gym: Building a Stronger, Healthier Lifestyle
+  Author: Jamellia Rutledge | Course: ITEC-236 Final Project
+  Date produced: 2026-12-04 | Date tested: 2026-12-06
+  Tested in: Google Chrome (desktop and phone-size window); HTML5 and CSS3 only plus jQuery and SlickNav
+  Comments: Navigation is shared on every page and turns into a SlickNav menu on small screens.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thank You: educational information about the benefits of going to the gym and exercising regularly.">
+  <meta name="keywords" content="gym, exercise, fitness, health, strength, endurance, nutrition, recovery">
+  <meta name="author" content="Jamellia Rutledge">
+  <meta name="date-produced" content="2026-12-04">
+  <meta name="date-tested" content="2026-12-06">
+  <title>Thank You | The Benefits of Going to the Gym</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&amp;family=Playfair+Display:ital,wght@0,600;1,500&amp;display=swap">
+  <link rel="stylesheet" href="slicknav.min.css">
+  <link rel="stylesheet" href="style.css" media="screen">
+  <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">&#9825; Stronger &amp; Healthier</a>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="physical-health.html">Physical Health</a></li>
+        <li><a href="mental-health.html">Mental Health</a></li>
+        <li><a href="strength-endurance.html">Strength &amp; Endurance</a></li>
+        <li><a href="gym-routine.html">Gym Routine</a></li>
+        <li><a href="nutrition-recovery.html">Nutrition &amp; Recovery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="panel">
+      <h1>Thank You!</h1>
+      <p>Your comments were received. The information you entered is shown in this page's address bar (URL) and below.</p>
+      <div class="data" id="data"></div>
+      <p style="text-align:center"><a class="button" href="index.html">&larr; Back to Home</a></p>
+    </section>
+    <script>
+      (function () {
+        var p = new URLSearchParams(window.location.search), box = document.getElementById("data");
+        [["First name","firstname"],["Last name","lastname"],["Email","email"],["Comments","comments"]].forEach(function (f) {
+          var d = document.createElement("p"), b = document.createElement("strong");
+          b.textContent = f[0] + ": "; d.appendChild(b); d.appendChild(document.createTextNode(p.get(f[1]) || ""));
+          box.appendChild(d);
+        });
+      })();
+    </script>
+  </main>
+
+  <footer>
+    <p><strong>The Benefits of Going to the Gym: Building a Stronger, Healthier Lifestyle</strong></p>
+    <p>This site is for education only. It is not medical advice and does not promise specific fitness results. Choose activities that match your abilities, and ask a qualified health professional if you have questions about exercising safely.</p>
+    <p><a href="index.html#references">References</a></p>
+    <p>Jamellia Rutledge &middot; ITEC-236 Final Project</p>
+    <p class="dates">Date produced: December 4, 2026 &middot; Date tested: December 6, 2026</p>
+  </footer>
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery.slicknav.min.js"></script>
+  <script>
+    $(function () {
+      $("#menu").slicknav({ prependTo: "header", label: "Menu", allowParentLinks: true });
+    });
+  </script>
+</body>
+</html>

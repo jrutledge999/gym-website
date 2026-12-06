@@ -1,0 +1,144 @@
+/* The Benefits of Going to the Gym - baby pink and white theme */
+:root {
+  --pink: #f8c8d8;
+  --pink-soft: #fde8ef;
+  --rose: #a8456b;
+  --text: #4a2a38;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Nunito", "Trebuchet MS", Verdana, sans-serif;
+  background: var(--white);
+  color: var(--text);
+  line-height: 1.7;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--rose); }
+a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--white); padding: .5rem 1rem; z-index: 10; }
+
+/* Header and navigation */
+header { background: var(--pink); text-align: center; padding: 1.1rem 1rem; }
+.brand {
+  display: inline-block; margin-bottom: .7rem;
+  font-family: "Playfair Display", Georgia, serif; font-size: 1.6rem; font-style: italic;
+  color: var(--text); text-decoration: none;
+}
+nav ul { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+nav ul a {
+  display: block; padding: .35rem 1rem; border-radius: 999px;
+  background: var(--white); color: var(--text); text-decoration: none; font-size: .95rem;
+}
+nav ul a:hover { background: var(--pink-soft); }
+nav ul a[aria-current="page"] { background: var(--rose); color: var(--white); }
+
+/* Layout */
+main { max-width: 1050px; margin: 0 auto; padding: 2rem 1.2rem; }
+section { margin-bottom: 2.5rem; }
+h1, h2, h3 { font-family: "Playfair Display", Georgia, serif; line-height: 1.25; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); color: var(--rose); margin-bottom: 1rem; }
+h2 { text-align: center; color: var(--rose); margin-bottom: 1.2rem; font-size: 1.8rem; }
+h3 { margin-bottom: .4rem; }
+p + p { margin-top: .8rem; }
+
+.hero { display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; }
+.hero > * { flex: 1 1 300px; min-width: 0; }
+.hero img { width: 100%; border-radius: 36px; box-shadow: 0 12px 30px rgba(168, 69, 107, .18); }
+.lead { font-size: 1.15rem; }
+
+.message {
+  background: var(--pink); border-radius: 22px; padding: 1.2rem 1.5rem;
+  text-align: center; margin-bottom: 2.5rem; font-size: 1.1rem;
+}
+.panel { background: var(--pink-soft); border-radius: 28px; padding: 2rem 1.5rem; }
+
+/* Cards */
+.cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
+.card {
+  flex: 1 1 220px; max-width: 330px;
+  background: var(--white); border: 2px solid var(--pink); border-radius: 24px;
+  padding: 1.3rem; box-shadow: 0 8px 20px rgba(168, 69, 107, .1);
+}
+.card h3 { color: var(--rose); }
+.topic { flex-basis: 170px; text-decoration: none; color: var(--text); text-align: center; transition: transform .2s; }
+.topic:hover, .topic:focus-visible { transform: translateY(-6px); }
+.topic:hover { border-color: var(--rose); }
+.topic img { border-radius: 16px; margin-bottom: .8rem; transition: transform .4s ease; }
+.topic:hover img, .topic:focus-visible img { transform: scale(1.08) rotate(-2deg); }
+.hero img { transition: transform .5s ease; }
+.hero img:hover { transform: scale(1.03) rotate(1deg); }
+.topic span { display: inline-block; margin-top: .6rem; color: var(--rose); font-weight: bold; }
+
+/* Lists */
+.tips, .steps { max-width: 650px; margin: 0 auto; }
+.tips { list-style: none; }
+.tips li, .steps li { background: var(--white); border-radius: 14px; padding: .7rem 1rem; margin-bottom: .6rem; }
+.tips li::before { content: "\2665  "; color: var(--rose); }
+.steps li { list-style-position: inside; }
+.refs { padding-left: 1.2rem; overflow-wrap: anywhere; }
+.refs li { margin-bottom: .8rem; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; background: var(--white); }
+caption { margin-bottom: .6rem; font-style: italic; }
+th, td { border: 1px solid var(--pink); padding: .65rem; text-align: left; vertical-align: top; }
+th { background: var(--pink); }
+
+.source { text-align: center; margin-bottom: 2rem; font-size: .95rem; }
+
+/* Buttons */
+.pager { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+.button {
+  padding: .7rem 1.4rem; border-radius: 999px; text-decoration: none;
+  background: var(--rose); color: var(--white); border: 2px solid var(--rose);
+}
+.button.light { background: var(--white); color: var(--rose); }
+
+footer { background: var(--pink); text-align: center; padding: 2rem 1.2rem; font-size: .92rem; }
+footer p { max-width: 750px; margin: 0 auto .6rem; }
+footer a { color: var(--text); }
+
+/* Navigation: full menu on wide screens, SlickNav on narrow screens */
+.slicknav_menu { display: none; }
+.slicknav_menu { background: var(--pink); font-family: "Nunito", sans-serif; }
+.slicknav_btn { background: var(--rose); border-radius: 999px; }
+.slicknav_nav a { color: var(--text); border-radius: 8px; }
+.slicknav_nav a:hover { background: var(--pink-soft); color: var(--text); }
+.dates { font-size: .85rem; }
+
+/* Two-column layout (flexbox) - becomes one column on phones */
+.two-col { display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.two-col > div { flex: 1 1 280px; min-width: 0; background: var(--white); border-radius: 18px; padding: 1.2rem; }
+.two-col h3 { color: var(--rose); }
+video { width: 100%; max-width: 640px; margin: 0 auto; display: block; border-radius: 20px; border: 4px solid var(--pink); }
+
+/* Form */
+form { max-width: 650px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+label { font-weight: bold; display: block; margin-bottom: .25rem; }
+input, textarea { width: 100%; padding: .7rem; border: 2px solid var(--pink); border-radius: 12px; font: inherit; color: var(--text); }
+input:focus, textarea:focus { outline: 3px solid var(--rose); }
+.form-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+button { font: inherit; cursor: pointer; }
+.data { max-width: 500px; margin: 0 auto 1.5rem; background: var(--white); border-radius: 16px; padding: 1rem 1.5rem; overflow-wrap: anywhere; }
+
+@media screen and (max-width: 860px) {
+  #menu { display: none; }
+  .slicknav_menu { display: block; }
+  .brand { display: block; }
+}
+
+@media screen and (max-width: 720px) {
+  .two-col { flex-direction: column; }
+  .hero { flex-direction: column; text-align: center; }
+  .hero > * { flex: 0 1 auto; }
+  th, td { padding: .45rem; font-size: .9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .topic, .topic img, .hero img { transition: none; }
+}
