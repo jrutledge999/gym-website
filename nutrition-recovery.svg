@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img">
+  <title>Illustration of a bowl of food, a water bottle and an apple</title>
+  <rect width="600" height="440" rx="36" fill="#fde8ef"/>
+  <circle cx="300" cy="215" r="170" fill="#f8c8d8"/>
+  <circle cx="75" cy="80" r="20" fill="#ffffff"/><circle cx="530" cy="105" r="32" fill="#ffffff"/><circle cx="520" cy="350" r="14" fill="#ffffff"/><circle cx="90" cy="340" r="26" fill="#ffffff"/>
+  <rect x="110" y="378" width="380" height="14" rx="7" fill="#ffffff"/>
+  <circle cx="215" cy="262" r="38" fill="#9cc79a"/><circle cx="272" cy="245" r="46" fill="#f2b36d"/><circle cx="330" cy="264" r="38" fill="#a8456b"/>
+  <path d="M150 275 H390 C385 345 335 378 270 378 C205 378 155 345 150 275Z" fill="#ffffff"/>
+  <rect x="415" y="150" width="38" height="30" rx="6" fill="#4a2a38"/><rect x="398" y="175" width="72" height="203" rx="22" fill="#ffffff"/><rect x="398" y="250" width="72" height="65" fill="#e58aa8"/>
+  <path d="M142 335c-18-16-52-4-48 24c4 30 28 34 48 22c20 12 44 8 48-22c4-28-30-40-48-24Z" fill="#a8456b"/>  <path d="M142 332 q0-18 14-26" fill="none" stroke="#4a2a38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

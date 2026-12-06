@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img">
+  <title>Illustration of a person doing a squat with a barbell</title>
+  <rect width="600" height="440" rx="36" fill="#fde8ef"/>
+  <circle cx="300" cy="215" r="170" fill="#f8c8d8"/>
+  <circle cx="75" cy="80" r="20" fill="#ffffff"/><circle cx="530" cy="105" r="32" fill="#ffffff"/><circle cx="520" cy="350" r="14" fill="#ffffff"/><circle cx="90" cy="340" r="26" fill="#ffffff"/>
+  <rect x="110" y="378" width="380" height="14" rx="7" fill="#ffffff"/>
+  <path d="M285 285 L225 300 L240 368" fill="none" stroke="#a8456b" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M315 285 L375 300 L360 368" fill="none" stroke="#a8456b" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M300 205 L300 280" fill="none" stroke="#e58aa8" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="145" r="30" fill="#4a2a38"/><circle cx="273" cy="121" r="15" fill="#4a2a38"/>
+  <rect x="140" y="190" width="320" height="14" rx="7" fill="#4a2a38"/>
+  <rect x="140" y="142" width="24" height="110" rx="10" fill="#a8456b"/>
+  <rect x="112" y="160" width="24" height="74" rx="10" fill="#e58aa8"/>
+  <rect x="436" y="142" width="24" height="110" rx="10" fill="#a8456b"/>
+  <rect x="464" y="160" width="24" height="74" rx="10" fill="#e58aa8"/>
+  <path d="M280 210 L245 240 L235 198" fill="none" stroke="#a8456b" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M320 210 L355 240 L365 198" fill="none" stroke="#a8456b" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>
